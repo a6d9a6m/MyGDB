@@ -1,246 +1,246 @@
 {
   "date": "2026-12-16",
-  "errored_at": "2026-12-16T03:20:19Z",
+  "errored_at": "2026-12-16T18:31:13Z",
   "items": [
     {
-      "source_id": "https://arxiv.org/abs/2612.19048",
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "source_id": "https://arxiv.org/abs/2612.22966",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpehel62uu/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpzgkeyrm1/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19057",
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "source_id": "https://arxiv.org/abs/2612.22969",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpgv44jm1s/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpwimwp_8v/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19067",
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "source_id": "https://arxiv.org/abs/2612.22981",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpz982vy8t/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpq25xpeh1/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19157",
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "source_id": "https://arxiv.org/abs/2612.22994",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp7emx2ezk/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpy3gmfgsf/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19200",
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "source_id": "https://arxiv.org/abs/2612.22997",
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp2e2om7ps/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpgjnz5w8_/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19215",
-      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "source_id": "https://arxiv.org/abs/2612.23011",
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpgind_0x0/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpyfk_c_on/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19228",
-      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "source_id": "https://arxiv.org/abs/2612.23020",
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpa0alker7/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpes06c7cn/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19234",
-      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "source_id": "https://arxiv.org/abs/2612.23041",
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpixrb71ow/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmph5fcbr5a/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19275",
-      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "source_id": "https://arxiv.org/abs/2612.23085",
+      "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpao5y9vec/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpvmta9d44/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://arxiv.org/abs/2612.19276",
-      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "source_id": "https://arxiv.org/abs/2612.23123",
+      "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpfe_17997/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmptr4r6cll/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://openai.com/index/the-judgement-bubble",
-      "title": "The judgement bubble",
+      "source_id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmphm4ll9rd/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp5k2zihsc/codex-analysis.json', '-']' returned non-zero exit status 1."
+    },
+    {
+      "source_id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "reason": "analysis_failed",
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpox06ajrs/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://openai.com/index/dynamic-weird-machine-programming",
       "title": "Dynamic Weird Machine Programming",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp_6vjcse8/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpyfdae5sq/codex-analysis.json', '-']' returned non-zero exit status 1."
+    },
+    {
+      "source_id": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "reason": "analysis_failed",
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpuraqqr2o/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://openai.com/index/enterprise-ai-in-2027",
       "title": "AI use is accelerating. So is the gap between companies.",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpiot5tr9o/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp8gok5k7w/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "title": "How Meesho lets AI clear low-risk pull requests",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp03ij8jl_/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp7ztvwo9d/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://openai.com/index/norad-tracks-santa-2026",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpoyj_b7ak/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpq6cy00lo/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://openai.com/index/meet-skydive",
       "title": "Meet Skydive",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp3tjuxbpa/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp4l_b3mr8/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://openai.com/index/preserving-human-understanding",
       "title": "Preserving human understanding in the age of superintelligence",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp0fhifp1k/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpej1z29hg/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://openai.com/index/is-insurance-the-answer",
       "title": "Is insurance the answer?",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp18wl6vhn/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp0gufhz_o/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "source_id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpu5qhwodw/codex-analysis.json', '-']' returned non-zero exit status 1."
-    },
-    {
-      "source_id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpjfs3g_ej/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpwnsx_99h/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "title": "A more helpful creative agent in Google Flow",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpa0ypztwc/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp1wfbxd7m/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpo40wbp0b/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpu6crzcxj/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "title": "How scientists really use AI, according to new data",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpik05cjqv/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpfwho8c35/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "title": "3 things we learned from 60 million AI interactions",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmph7a2k8qk/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpuc46twse/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "title": "New updates to SynthID Detector",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpzafr_l72/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpbd4r50yx/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "title": "Playground is expanding to more countries and languages around the world.",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpu5_y432t/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp0uqmh_3b/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "title": "Search Live adds new visual responses for your voice conversations.",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmplz5hvw1r/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmprdovtid8/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpg25mbbst/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpus1o7ydx/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpehu2mu64/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpg35zo91p/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
-      "source_id": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "source_id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "Hugging Face Memo Series",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp9fp9xivc/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpgjky21wj/codex-analysis.json', '-']' returned non-zero exit status 1."
+    },
+    {
+      "source_id": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "reason": "analysis_failed",
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmperf07l_v/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpzql4okh4/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmph06ziz2s/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpbdas364m/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp0n32i0dw/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp3f3ujj2t/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpj4n8vdxm/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://huggingface.co/blog/diffusersjs",
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp5qy1p1s4/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpfsf66ham/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://huggingface.co/blog/phonon-small",
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpw4pd2z4j/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpi7h40gvr/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://huggingface.co/blog/training-swarms-part-2",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpla8ytw_8/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpo2emn0c_/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://huggingface.co/blog/hf-s3ream",
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp086ydnrh/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpnwo1cokn/codex-analysis.json', '-']' returned non-zero exit status 1."
     },
     {
       "source_id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "title": "Training the next Olmo with Google Cloud TPUs",
       "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpzzydhts_/codex-analysis.json', '-']' returned non-zero exit status 1."
-    },
-    {
-      "source_id": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpe4k5u171/codex-analysis.json', '-']' returned non-zero exit status 1."
-    },
-    {
-      "source_id": "https://huggingface.co/blog/phonon-15-languages",
-      "title": "Phonon TTS now speaks 15 languages",
-      "reason": "analysis_failed",
-      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmp31vq_k8q/codex-analysis.json', '-']' returned non-zero exit status 1."
+      "detail": "Command '['codex', 'exec', '--sandbox', 'read-only', '--cd', '/home/runner/work/MyGDB/MyGDB', '--color', 'never', '--model', 'gpt-5.4', '--output-last-message', '/home/runner/work/MyGDB/MyGDB/.tmp/tmpvb6tk9bw/codex-analysis.json', '-']' returned non-zero exit status 1."
     }
   ]
 }
